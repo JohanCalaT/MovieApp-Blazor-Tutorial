@@ -9,7 +9,7 @@
 
 **Una aplicación moderna de películas con interfaz estilo streaming premium**
 
-[🚀 Demo en Vivo](#) • [📚 Tutorial Completo](./TUTORIAL_COMPLETO.md) • [🎨 Mejoras Visuales](./MEJORAS_VISUALES.md) • [⚡ Ejecución Rápida](./INSTRUCCIONES_EJECUCION.md)
+[🚀 Usar Plantilla](https://github.com/JohanCalaT/MovieApp-Blazor-Tutorial/generate) • [📚 Tutorial Completo](./TUTORIAL_COMPLETO.md) • [🎨 Mejoras Visuales](./MEJORAS_VISUALES.md) • [⚡ Ejecución Rápida](./INSTRUCCIONES_EJECUCION.md)
 
 </div>
 
@@ -52,12 +52,18 @@
 
 ## 🚀 Inicio Rápido
 
-### Prerrequisitos
-- [.NET 9 SDK](https://dotnet.microsoft.com/download)
-- Editor de código (VS Code, Visual Studio)
-- Navegador web moderno
+### 🎯 **Opción 1: Usar como Plantilla (Recomendado)**
 
-### Instalación y Ejecución
+1. **Clic en "Use this template"** → [Crear nuevo repositorio](https://github.com/JohanCalaT/MovieApp-Blazor-Tutorial/generate)
+2. **Nombra tu proyecto** y configura la visibilidad
+3. **Clona tu nuevo repositorio**:
+```bash
+git clone https://github.com/TU-USUARIO/TU-PROYECTO.git
+cd TU-PROYECTO/MovieApp
+dotnet run
+```
+
+### 🔄 **Opción 2: Clonar Directamente**
 
 ```bash
 # Clonar el repositorio
@@ -69,6 +75,11 @@ cd MovieApp-Blazor-Tutorial/MovieApp
 # Ejecutar la aplicación
 dotnet run
 ```
+
+### Prerrequisitos
+- [.NET 9 SDK](https://dotnet.microsoft.com/download)
+- Editor de código (VS Code, Visual Studio)
+- Navegador web moderno
 
 🌐 **Abrir en el navegador**: `https://localhost:5001`
 
@@ -142,16 +153,52 @@ MovieApp/
 
 ---
 
+## 📋 Usar como Plantilla
+
+Este repositorio está configurado como **GitHub Template Repository**, lo que significa que puedes usarlo como base para crear tu propio proyecto.
+
+### 🎯 **Ventajas de usar la plantilla:**
+- ✅ **Proyecto base completo** con toda la estructura
+- ✅ **Documentación incluida** y personalizable
+- ✅ **Issues templates** configurados
+- ✅ **Pull request template** incluido
+- ✅ **Licencia MIT** ya configurada
+- ✅ **Gitignore optimizado** para .NET
+
+### 🚀 **Pasos para usar la plantilla:**
+
+1. **Clic en "Use this template"** en la parte superior del repositorio
+2. **Configura tu nuevo repositorio:**
+   - Nombre del repositorio
+   - Descripción personalizada
+   - Visibilidad (público/privado)
+3. **Clona tu nuevo repositorio**
+4. **Personaliza el proyecto:**
+   - Actualiza el README con tu información
+   - Modifica la configuración según tus necesidades
+   - Agrega tus propias funcionalidades
+
+### 🎓 **Casos de uso ideales:**
+- **Talleres educativos** de Blazor
+- **Proyectos estudiantiles** de desarrollo web
+- **Prototipos rápidos** de aplicaciones de películas
+- **Base para aplicaciones** de entretenimiento
+- **Ejemplos de arquitectura** Clean Architecture
+
+---
+
 ## 🤝 Contribuciones
 
 ¡Las contribuciones son bienvenidas! Este proyecto es educativo y está abierto a mejoras.
 
 ### 🔧 **Cómo Contribuir**
-1. Fork el proyecto
+1. **Usar como plantilla** o hacer fork del proyecto
 2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
 3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
 4. Push a la rama (`git push origin feature/AmazingFeature`)
 5. Abre un Pull Request
+
+📋 **Ver la [Guía de Contribución](./CONTRIBUTING.md) completa**
 
 ### 💡 **Ideas para Contribuir**
 - Nuevas funcionalidades (búsqueda, filtros, favoritos)
